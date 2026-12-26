@@ -1,0 +1,6 @@
+{
+  "name": "Bijli Predictor",
+  "description": "Estimate monthly household electricity usage and cost using your prediction API, compare AC scenarios, forecast a full year, manage history, and explore uploaded synthetic CSV data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
